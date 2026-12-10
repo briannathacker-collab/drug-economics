@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-08T23:14:31.168761",
+  "checked_at": "2026-12-10T00:43:39.093120",
   "issues_found": 308,
   "issues": [
-    "STALE: CMS ASP last updated 274 days ago (threshold: 120)",
+    "STALE: CMS ASP last updated 276 days ago (threshold: 120)",
     "STALE: No changelog entries found for WAC Monitor",
     "STALE: No changelog entries found for SEC 10-Q",
     "STALE: No changelog entries found for IRA/CMS",
-    "STALE: FDA Orange Book last updated 112 days ago (threshold: 35)",
+    "STALE: FDA Orange Book last updated 114 days ago (threshold: 35)",
     "STALE: No changelog entries found for ClinicalTrials.gov",
     "MISSING INSTITUTION: Humira COGS estimate has no institution",
     "MISSING INSTITUTION: Humira COGS estimate has no institution",

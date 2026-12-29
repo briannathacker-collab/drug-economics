@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-28T21:55:49.230025",
+  "checked_at": "2026-12-29T17:50:24.882423",
   "issues_found": 309,
   "issues": [
-    "STALE: CMS ASP last updated 294 days ago (threshold: 120)",
+    "STALE: CMS ASP last updated 295 days ago (threshold: 120)",
     "STALE: No changelog entries found for WAC Monitor",
     "STALE: No changelog entries found for SEC 10-Q",
     "STALE: No changelog entries found for IRA/CMS",
-    "STALE: FDA Orange Book last updated 132 days ago (threshold: 35)",
+    "STALE: FDA Orange Book last updated 133 days ago (threshold: 35)",
     "STALE: No changelog entries found for ClinicalTrials.gov",
-    "STALE: FDA Purple Book last updated 25 days ago (threshold: 10)",
+    "STALE: FDA Purple Book last updated 26 days ago (threshold: 10)",
     "MISSING INSTITUTION: Humira COGS estimate has no institution",
     "MISSING INSTITUTION: Humira COGS estimate has no institution",
     "MISSING INSTITUTION: Keytruda COGS estimate has no institution",

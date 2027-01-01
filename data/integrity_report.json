@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-31T19:13:11.597511",
-  "issues_found": 309,
+  "checked_at": "2027-01-01T18:03:05.005301",
+  "issues_found": 310,
   "issues": [
-    "STALE: CMS ASP last updated 297 days ago (threshold: 120)",
+    "STALE: CMS ASP last updated 298 days ago (threshold: 120)",
     "STALE: No changelog entries found for WAC Monitor",
     "STALE: No changelog entries found for SEC 10-Q",
     "STALE: No changelog entries found for IRA/CMS",
-    "STALE: FDA Orange Book last updated 135 days ago (threshold: 35)",
+    "STALE: FDA Orange Book last updated 136 days ago (threshold: 35)",
     "STALE: No changelog entries found for ClinicalTrials.gov",
-    "STALE: FDA Purple Book last updated 28 days ago (threshold: 10)",
+    "STALE: FDA Purple Book last updated 29 days ago (threshold: 10)",
     "MISSING INSTITUTION: Humira COGS estimate has no institution",
     "MISSING INSTITUTION: Humira COGS estimate has no institution",
     "MISSING INSTITUTION: Keytruda COGS estimate has no institution",
@@ -310,6 +310,7 @@
     "MISSING POPULATION SOURCE URL: Botox in delay_tactics has no population_source_url",
     "MISSING POPULATION SOURCE: Rituxan in delay_tactics has no population_source",
     "MISSING POPULATION SOURCE URL: Rituxan in delay_tactics has no population_source_url",
+    "OUTDATED DATA: 25 records in cms_asp.json are 9+ quarters old",
     "FRESHNESS WARNING: 100/100 records in wac_prices.json have effective_date older than 180 days"
   ],
   "status": "FAIL"
